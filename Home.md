@@ -1,0 +1,1 @@
+This wiki is aimed to provide detailed explanations about all the kind of the grid layouts this package offers.
