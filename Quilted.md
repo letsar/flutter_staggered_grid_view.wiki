@@ -1,6 +1,6 @@
 # Quilted Layout
 
-![Overview][overview]
+[[/images/quilted/overview.png|Overview]]
 
 The **Quilted** layout is one of the four types of Image lists, showcased in [Material Design][material-image-lists].
 It is implemented as a specific `GridDelegate` and can be used with the Flutter built-in widgets called `SliverGrid` and `GridView`.
@@ -29,7 +29,7 @@ GridView.custom(
 
 This is the number of divisions in the cross axis. For example a `crossAxisCount` of 4, in a vertical direction, means that the grid is divided in 4 columns. By defining this, a grid can be divided into multiple squared cells:
 
-![Cells][cells]
+[[/images/quilted/cells.png|Cells]]
 
 ## Pattern
 
@@ -38,31 +38,26 @@ For example in a vertical direction, a `QuiltedGridTile(1, 2)` represents a tile
 
 ## Repeat pattern
 
-The repear pattern define how the pattern is repeating.
+The repeat pattern define how the pattern is repeating.
 There are 3 built-in repeating modes.
 
 ### QuiltedGridRepeatPattern.same
 
 This is the default value. The pattern is repeating in the same order:
 
-![QuiltedGridRepeatPattern.same][repeating-same]
+[[/images/quilted/same.png|QuiltedGridRepeatPattern.same]]
 
 ### QuiltedGridRepeatPattern.inverted
 
 Indicates to use an inversion symmetry between one run and the next one:
 
-![QuiltedGridRepeatPattern.inverted][repeating-inverted]
+[[/images/quilted/inverted.png|QuiltedGridRepeatPattern.inverted]]
 
 ### QuiltedGridRepeatPattern.mirrored
 
 Indicates to use an axial symmetry between one run and the next one:
 
-![QuiltedGridRepeatPattern.mirrored][repeating-mirrored]
+[[/images/quilted/mirrored.png|QuiltedGridRepeatPattern.mirrored]]
 
 <!-- LINKS -->
-[overview]: /images/quilted/overview.png
-[cells]: /images/quilted/cells.png
-[repeating-same]: /images/quilted/same.png
-[repeating-inverted]: /images/quilted/inverted.png
-[repeating-mirrored]: /images/quilted/mirrored.png
 [material-image-lists]: https://material.io/components/image-lists
