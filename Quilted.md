@@ -36,6 +36,60 @@ This is the number of divisions in the cross axis. For example a `crossAxisCount
 The pattern is a list of `QuiltedGridTile`. Each tile indicates the how many cells the tile should take in the main axis and in the cross axis.
 For example in a vertical direction, a `QuiltedGridTile(1, 2)` represents a tile which is one cell high and two cells wide.
 
+### Examples
+
+[[/images/quilted/pattern_01.png|Pattern example 1]]
+
+```dart
+GridView.custom(
+  gridDelegate: SliverQuiltedGridDelegate(
+    crossAxisCount: 3,
+    mainAxisSpacing: 4,
+    crossAxisSpacing: 4,
+    repeatPattern: QuiltedGridRepeatPattern.inverted,
+    pattern: [
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(2, 2),
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(1, 1),
+    ],
+  ),
+  childrenDelegate: SliverChildBuilderDelegate(
+    (context, index) => Tile(index: index),
+  ),
+);
+```
+
+[[/images/quilted/pattern_02.png|Pattern example 2]]
+
+```dart
+GridView.custom(
+  gridDelegate: SliverQuiltedGridDelegate(
+    crossAxisCount: 3,
+    mainAxisSpacing: 4,
+    crossAxisSpacing: 4,
+    repeatPattern: QuiltedGridRepeatPattern.inverted,
+    pattern: [
+      QuiltedGridTile(1, 2),
+      QuiltedGridTile(2, 1),
+      QuiltedGridTile(2, 1),
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(1, 1),
+      QuiltedGridTile(2, 1),
+      QuiltedGridTile(1, 2),
+    ],
+  ),
+  childrenDelegate: SliverChildBuilderDelegate(
+    (context, index) => Tile(index: index),
+  ),
+);
+```
+
 ## Repeat pattern
 
 The repeat pattern define how the pattern is repeating.
