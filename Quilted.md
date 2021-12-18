@@ -93,25 +93,55 @@ GridView.custom(
 ## Repeat pattern
 
 The repeat pattern define how the pattern is repeating.
-There are 3 built-in repeating modes.
+There are 3 built-in repeating modes and you can found them in the `QuiltedGridRepeatPattern` class.
 
-### QuiltedGridRepeatPattern.same
+### The pattern **same**
 
 This is the default value. The pattern is repeating in the same order:
 
 [[/images/quilted/same.png|QuiltedGridRepeatPattern.same]]
 
-### QuiltedGridRepeatPattern.inverted
+### The pattern **inverted**
 
 Indicates to use an inversion symmetry between one run and the next one:
 
 [[/images/quilted/inverted.png|QuiltedGridRepeatPattern.inverted]]
 
-### QuiltedGridRepeatPattern.mirrored
+### The pattern **mirrored**
 
 Indicates to use an axial symmetry between one run and the next one:
 
 [[/images/quilted/mirrored.png|QuiltedGridRepeatPattern.mirrored]]
+
+## TextDirection
+
+This layout uses the ambient `TextDirection` to know if it should create the grid from left-to-right
+or right-to-left.
+Just add a `Directionality` widget above the `GridView` (or `CustomScrollView`) to set the order in which the tiles are rendered.
+
+```dart
+Directionality(
+  textDirection: TextDirection.rtl,
+  child: GridView.custom(
+    gridDelegate: SliverQuiltedGridDelegate(
+      crossAxisCount: 4,
+      mainAxisSpacing: 4,
+      crossAxisSpacing: 4,
+      repeatPattern: QuiltedGridRepeatPattern.inverted,
+      pattern: [
+        QuiltedGridTile(2, 2),
+        QuiltedGridTile(1, 1),
+        QuiltedGridTile(1, 1),
+        QuiltedGridTile(1, 2),
+      ],
+    ),
+    childrenDelegate: SliverChildBuilderDelegate(
+      (context, index) => Tile(index: index),
+    ),
+  ),
+),
+```
+
 
 <!-- LINKS -->
 [material-image-lists]: https://material.io/components/image-lists
