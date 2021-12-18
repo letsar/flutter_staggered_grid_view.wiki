@@ -33,7 +33,7 @@ This is the number of divisions in the cross axis. For example a `crossAxisCount
 
 ## Pattern
 
-The pattern is a list of `QuiltedGridTile`. Each tile indicates the how many cells the tile should take in the main axis and in the cross axis.
+The pattern is a list of `QuiltedGridTile`. Each tile indicates how many cells the tile should take in the main axis and in the cross axis.
 For example in a vertical direction, a `QuiltedGridTile(1, 2)` represents a tile which is one cell high and two cells wide.
 
 ### Examples
