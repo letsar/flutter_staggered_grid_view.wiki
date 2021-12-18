@@ -113,7 +113,7 @@ That's why in the second row the `end` represents the left side.
 
 To respect the Material Guidelines, you can also set a parameter called `tileBottomSpace` which adds a specifc amount of space below the tile. This space is intended to be used for displaying a text describing the tile. If you use this feature, your widget should have the same amount of pixels for this part. 
 
-[[/images/woven/pattern_tile_bottom_space.png|Tile Bottom Space]
+[[/images/woven/pattern_tile_bottom_space.png|Tile Bottom Space]]
 
 ## TextDirection
 
