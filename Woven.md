@@ -3,6 +3,7 @@
 [[/images/woven/overview.png|Overview]]
 
 The **Woven** layout is one of the four types of Image lists, showcased in [Material Design][material-image-lists].
+
 It is implemented as a specific `GridDelegate` and can be used with the Flutter built-in widgets called `SliverGrid` and `GridView`.
 
 ```dart
@@ -41,6 +42,7 @@ Use this constructor when you want to always have the same number of division in
 
 This constructor is used to set a maximum extent for each division in the cross axis.
 You can control this through the `maxCrossAxisExtent` parameter.
+
 For example, in the case of a vertical 408px wide grid and without spacings between tiles, if you set the `maxCrossAxisExtent` to 204, the grid will have two 204px wide columns. If you set the `maxCrossAxisExtent` to 150, it will have three 136px wide columns (because the layout will try to give has mush space to each column without exceeding 150px).
 
 Use this constructor when you want to show more or less items in the cross axis extent depending on the available space.
@@ -119,6 +121,7 @@ To respect the Material Guidelines, you can also set a parameter called `tileBot
 
 This layout uses the ambient `TextDirection` to know if it should create the grid from left-to-right
 or right-to-left.
+
 Just add a `Directionality` widget above the `GridView` (or `CustomScrollView`) to set the order in which the tiles are rendered.
 
 ```dart

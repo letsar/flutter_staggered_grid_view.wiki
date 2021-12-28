@@ -30,6 +30,7 @@ GridView.custom(
 ## Layout mechanism
 
 Each tile is placed next to the previous one and its position is shifted by `crossAxisSpacing` pixels in the cross axis and `mainAxisSpacing` pixels in the main axis.
+
 For example if we had four tiles to place in the cross axis, the layout would look like this:
 
 [[/images/staired/mechanism.png|Mechanism]]
@@ -68,6 +69,7 @@ This parameter can be set to indicate if the direction of the first run should b
 
 This layout uses the ambient `TextDirection` to know if it should create the grid from left-to-right
 or right-to-left.
+
 Just add a `Directionality` widget above the `GridView` (or `CustomScrollView`) to set the order in which the tiles are rendered.
 
 

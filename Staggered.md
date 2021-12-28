@@ -3,6 +3,7 @@
 [[/images/staggered/overview.png|Overview]]
 
 The **StaggeredGrid** let's you creating a custom layout made of tiles with different sizes.
+
 This layout is only intended for a small number of items. 
 
 ```dart
@@ -43,6 +44,7 @@ StaggeredGrid.count(
 ## Constructors
 
 This `StaggeredGridTile` has two main named constructors.
+
 The other constructor can be used if you want a more specific behavior.
 
 ### The count constructor
@@ -56,6 +58,7 @@ Use this constructor when you want to always have the same number of division in
 
 This constructor is used to set a maximum extent for each division in the cross axis.
 You can control this through the `maxCrossAxisExtent` parameter.
+
 For example, in the case of a vertical 408px wide grid and without spacings between tiles, if you set the `maxCrossAxisExtent` to 204, the grid will have two 204px wide columns. If you set the `maxCrossAxisExtent` to 150, it will have three 136px wide columns (because the layout will try to give has mush space to each column without exceeding 150px).
 
 Use this constructor when you want to show more or less items in the cross axis extent depending on the available space.
@@ -63,8 +66,11 @@ Use this constructor when you want to show more or less items in the cross axis 
 ## Spacings
 
 All constructors have a `mainAxisSpacing` and a `crossAxisSpacing` parameters.
+
 The `mainAxisSpacing` define the amount of pixels between two tiles in the main axis.
+
 The `crossAxisSpacing` define the amount of pixels between two tiles in the cross axis.
+
 For example, in a vertical grid, the columns are separated by a space with a value of `crossAxisSpacing` and each tile is separated from the next one within the same column by a space with a value of `mainAxisSpacing`.
 
 ## AxisDirection
@@ -80,6 +86,7 @@ The `StaggeredGridTile` comes with two constructors. Each of them is independent
 ### The count constructor
 
 This constructor is used to indicate the number of cells, occupied by a tile, in the main axis.
+
 For example, in a vertical grid, the configuration below will create a tile occupying 2 columns and having a height of one column wide:
 
 ```dart
@@ -103,6 +110,7 @@ StaggeredGridTile.count(
 ### The extent constructor
 
 This constructor is used to explicitly indicate the number of pixels occupied by the tile in the main axis.
+
 For example, in a vertical grid, the configuration below will create a tile occupying 2 columns and having a height of 200 logical pixels:
 
 ```dart
@@ -117,6 +125,7 @@ StaggeredGridTile.extent(
 
 This layout uses the ambient `TextDirection` to know if it should create the grid from left-to-right
 or right-to-left.
+
 Just add a `Directionality` widget above the `StaggeredGrid` to set the order in which the tiles are rendered.
 
 ```dart
