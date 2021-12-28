@@ -166,6 +166,7 @@ The `StaggeredGrid` is not a **GridView** and does not have a Sliver alter-ego. 
 They are two main reasons for this:
 
 1. The layout mechanism doesn't work very well with infinite scroll.
+
 For example, in the layout below, the light blue area is what it's currently visible for the user. The children 1, 2, 3 and 4 are visible.
 
 [[/images/staggered/infinite_scroll_before.png|Infinite scroll before]]
@@ -177,4 +178,5 @@ If we add a 1x1 tile, this is how the layout will place the next child:
 As you can see, it will not be visible for the user. Having various sizes in the cross axis in not great for this kind of use case.
 
 2. I didn't find a performant algorithm to do it.
+
 The initial version of this package had performance issues and finding an efficient algorithm for this use case is not in my priorities for the moment.
