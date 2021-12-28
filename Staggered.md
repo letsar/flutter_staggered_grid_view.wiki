@@ -161,7 +161,7 @@ Directionality(
 
 ### Why this component is not built to handle a lot of children?
 
-The `StaggeredGrid` is not a **GridView** and does not have a Sliver alter-ego. It's like a `Column`. All children are layout event if they are not visible.
+The `StaggeredGrid` is not a **GridView** and does not have a Sliver alter-ego. It's like a `Column`. All children are layout even if they are not visible.
 
 They are two main reasons for this:
 
